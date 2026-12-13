@@ -1,6 +1,6 @@
 {
-  "versionCode": 5,
-  "versionName": "1.4",
+  "versionCode": 6,
+  "versionName": "1.5",
   "apkUrl": "https://raw.githubusercontent.com/jesusmvs99/tacos-chente-app/main/tacos-chente.apk",
-  "notes": "Logo Tacos Chente y diseño profesional."
+  "notes": "Cuentas abiertas: Cliente 1, Cliente 2... se cobra al final."
 }
