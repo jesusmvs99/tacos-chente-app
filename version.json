@@ -1,6 +1,6 @@
 {
-  "versionCode": 6,
-  "versionName": "1.5",
+  "versionCode": 7,
+  "versionName": "1.6",
   "apkUrl": "https://raw.githubusercontent.com/jesusmvs99/tacos-chente-app/main/tacos-chente.apk",
-  "notes": "Cuentas abiertas: Cliente 1, Cliente 2... se cobra al final."
+  "notes": "Deshacer al agregar y al cobrar, badge de clientes abiertos y vibración. Firma nueva: desinstalar la v1.5 antes de instalar."
 }
